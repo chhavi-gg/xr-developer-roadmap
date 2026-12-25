@@ -2,7 +2,7 @@
 
 A step-by-step path from "I can code a little" to "I can build and ship an AR or VR app". At every step: what to learn, one small project, and how to know you're ready to move on.
 
-![Roadmap with seven steps, from foundations to showing your work](docs/roadmap.svg)
+![Seven steps, from foundations to showing your work](docs/how.jpg)
 
 ## Contents
 
