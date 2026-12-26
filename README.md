@@ -1,36 +1,65 @@
-# XR Developer Roadmap
-
-A step-by-step path from "I can code a little" to "I can build and ship an AR or VR app". At every step: what to learn, one small project, and how to know you're ready to move on.
+# Where do I start with AR and VR?
 
 ![Seven steps, from foundations to showing your work](docs/how.jpg)
 
-## Contents
+This is a path from "I've seen a headset once" to "I can build and share an AR or VR app". It tells you what to learn, in what order, what to build and which jobs use it. You don't need a headset to begin.
 
-- [What is XR?](#what-is-xr)
-- [Choose your lane](#choose-your-lane)
-- [Step 1: Foundations](#step-1-foundations)
-- [Step 2: 3D basics](#step-2-3d-basics)
-- [Step 3: Your lane](#step-3-your-lane)
-- [Step 4: XR skills](#step-4-xr-skills)
-- [Step 5: Performance](#step-5-performance)
-- [Step 6: Specialise](#step-6-specialise)
-- [Step 7: Show your work](#step-7-show-your-work)
-- [No headset? Start anyway](#no-headset-start-anyway)
-- [Mistakes that cost months](#mistakes-that-cost-months)
+## Start here
+
+| You are | Your first three steps |
+|---|---|
+| **A student** | 1. Try [Furniture in AR](https://chhavi-gg.github.io/ar-furniture-configurator/) on your phone or computer<br>2. Do step 1 of [three.js, Step by Step](https://chhavi-gg.github.io/threejs-step-by-step/)<br>3. Change one of the [Ten WebXR Projects](https://chhavi-gg.github.io/ten-webxr-projects/) |
+| **Working in tech** | 1. [WebXR Lessons](https://chhavi-gg.github.io/webxr-lessons/), if you know JavaScript<br>2. [Choose your lane](#choose-your-lane): web, Unity, Unreal or native<br>3. Build one small thing for your own field |
+| **Not technical, or a designer** | 1. Try [Glasses Try-On](https://chhavi-gg.github.io/glasses-try-on-ar/) and [Portal Worlds](https://chhavi-gg.github.io/ar-portal-worlds/)<br>2. Read the [XR Design Guide](https://github.com/chhavi-gg/xr-ux-design-guide), no code<br>3. Draw one idea on paper and test it on a friend |
+
+**On this page:** [What is XR?](#what-is-xr) · [Why care?](#why-should-i-care) · [See it](#what-does-it-look-like) · [Roadmap](#the-roadmap) · [No headset?](#no-headset-start-anyway) · [Project ideas](#what-can-i-build) · [Jobs](#which-jobs-use-this) · [What next](#what-next)
 
 ## What is XR?
 
+- **AR** adds things to your real room. You point your phone at the floor and see a sofa there.
+- **VR** replaces your room. You put on a headset and stand somewhere else.
+- **MR** is in between: digital things that know where your walls and table are.
+
+**XR** is the short name for all of them. The skills overlap heavily, so you don't have to choose at the start.
+
 ![AR, MR and VR on one line from reality to a virtual world](docs/spectrum.svg)
 
-XR covers all of them. The skills overlap heavily, so you don't have to choose between AR and VR at the start.
+## Why should I care?
 
-It also helps to see what sits under your code:
+- **Glasses are bringing it to more people.** Shipments of XR headsets and glasses rose [35.3% in a year](https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/) in the second quarter of 2026, and most were glasses. (IDC)
+- **More growth is expected.** IDC forecasts [26.3% more units in 2026 and 40.5% more in 2027](https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/).
+- **It can teach faster.** In a PwC study, people trained in VR finished [up to four times faster](https://www.cornerstoneondemand.com/resources/article/vr-soft-skills-training-study/) than in a classroom. It was one company and one course, so treat it as a hint, not a rule.
 
-![Your app, engine, standard, runtime and device](docs/stack.svg)
+**The other side:** this is a smaller field than AI or cloud, and most of those glasses have [no display at all](https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/). Learn skills that also work elsewhere: 3D, JavaScript, Unity, design.
 
-The middle layer is the important one. **WebXR** and **OpenXR** are shared standards, so what you learn on one headset mostly works on the next.
+## What does it look like?
 
-## Choose your lane
+All of these open in your browser.
+
+| Open this | The idea behind it |
+|---|---|
+| [Furniture in AR](https://chhavi-gg.github.io/ar-furniture-configurator/) | See a product at real size before you buy |
+| [Glasses Try-On](https://chhavi-gg.github.io/glasses-try-on-ar/) | Put something on a moving face |
+| [Portal Worlds](https://chhavi-gg.github.io/ar-portal-worlds/) | Step from your room into another place |
+| [Hand Tracking](https://chhavi-gg.github.io/hand-tracking-playground/) | Use your hands with no controller |
+| [Physics Game](https://chhavi-gg.github.io/xr-physics-sandbox/) | Learn by doing, in 18 small steps |
+| [Cyberattack Globe](https://chhavi-gg.github.io/cyber-attack-globe/) | Turn a list of facts into something you explore |
+
+## The roadmap
+
+About six months at five hours a week. The times are estimates. Everything here can be learnt free.
+
+| Step | You learn | Time | Use |
+|---|---|---|---|
+| 1 | Foundations: one language, Git, a little maths | 4 weeks | [XR Maths](https://github.com/chhavi-gg/xr-math-visualized) |
+| 2 | 3D basics | 4 weeks | [three.js, Step by Step](https://chhavi-gg.github.io/threejs-step-by-step/) |
+| 3 | Your lane: web, Unity, Unreal or native | 4 to 6 weeks | [WebXR Lessons](https://chhavi-gg.github.io/webxr-lessons/) for web |
+| 4 | What makes XR different | 3 weeks | [XR Design Guide](https://github.com/chhavi-gg/xr-ux-design-guide) |
+| 5 | Keep it fast | 2 weeks | Your own project |
+| 6 | Specialise | 4 weeks | [XR Toolkit](https://github.com/chhavi-gg/awesome-xr-toolkit) |
+| 7 | Show your work | 1 week | GitHub and a short video |
+
+### Choose your lane
 
 | Lane | Choose it if | You write | Good for | The hard part |
 |---|---|---|---|---|
@@ -43,7 +72,13 @@ The middle layer is the important one. **WebXR** and **OpenXR** are shared stand
 
 **One warning for web:** as of December 2026, [Safari on iPhone doesn't support WebXR AR](https://caniuse.com/wf-webxr-ar). Apple Vision Pro supports the VR mode. On iPhones, use [AR Quick Look](https://developer.apple.com/augmented-reality/quick-look/) for placing models.
 
-## Step 1: Foundations
+It also helps to see what sits under your code:
+
+![Your app, engine, standard, runtime and device](docs/stack.svg)
+
+The middle layer is the important one. **WebXR** and **OpenXR** are shared standards, so what you learn on one headset mostly works on the next.
+
+### Step 1: Foundations
 
 **Learn**
 - One language well: JavaScript for web, C# for Unity
@@ -54,7 +89,7 @@ The middle layer is the important one. **WebXR** and **OpenXR** are shared stand
 
 **Ready when** you can explain why movement must be multiplied by the time since the last frame.
 
-## Step 2: 3D basics
+### Step 2: 3D basics
 
 **Learn**
 - Scene, camera, mesh, material, light
@@ -68,7 +103,7 @@ The middle layer is the important one. **WebXR** and **OpenXR** are shared stand
 
 **Use:** [three.js manual](https://threejs.org/manual/), [Blender](https://www.blender.org), [Khronos sample models](https://github.com/KhronosGroup/glTF-Sample-Assets)
 
-## Step 3: Your lane
+### Step 3: Your lane
 
 Pick one. Finish its project before opening another.
 
@@ -109,7 +144,7 @@ Pick one. Finish its project before opening another.
 
 Also worth knowing: [Godot XR](https://docs.godotengine.org/en/stable/tutorials/xr/index.html) (free, open source), [Babylon.js](https://doc.babylonjs.com/features/featuresDeepDive/webXR/) and [StereoKit](https://stereokit.net).
 
-## Step 4: XR skills
+### Step 4: XR skills
 
 This is where XR stops being "3D with a headset".
 
@@ -126,7 +161,7 @@ This is where XR stops being "3D with a headset".
 
 **Ready when** someone who has never worn a headset finishes your task without help.
 
-## Step 5: Performance
+### Step 5: Performance
 
 At 72 frames per second you have **13.9 ms** for everything, for both eyes. At 90 it is 11.1 ms.
 
@@ -145,7 +180,7 @@ Other Meta pages give higher ranges for simple scenes, so treat these as a safe 
 
 **Ready when** you measure before you optimise.
 
-## Step 6: Specialise
+### Step 6: Specialise
 
 | Path | Study | Start with |
 |---|---|---|
@@ -156,14 +191,12 @@ Other Meta pages give higher ranges for simple scenes, so treat these as a safe 
 | Multiplayer | syncing, voice, avatars, safety | your engine's networking guide |
 | Social AR | face and world effects | [Lens Studio](https://developers.snap.com/lens-studio/home) |
 
-## Step 7: Show your work
+### Step 7: Show your work
 
 - **Three finished projects** beat ten started ones.
 - Record a **30-second video** for each. Most people who look won't have a headset.
 - In the README, say what it does, how to run it, what was hard, and what doesn't work yet.
 - Show one project where you **measured and improved** something.
-
-Ideas, from small to large: AR business card, room measuring tool, VR drum kit, furniture preview, hand-tracked puzzle, museum guide, safety training scene, shared whiteboard.
 
 ## No headset? Start anyway
 
@@ -181,9 +214,39 @@ Ideas, from small to large: AR business card, room measuring tool, VR drum kit, 
 5. Copying a flat interface into 3D and calling it spatial.
 6. Buying models before checking their licence.
 
-## Keep up
+## What can I build?
 
-[Immersive Web](https://immersiveweb.dev) for browser standards, [Khronos](https://www.khronos.org/openxr/) for OpenXR, and the release notes for your engine. Read them monthly, not daily.
+| Level | Ideas |
+|---|---|
+| **Easy** (a weekend) | An AR business card. A room measuring tool. A planet that sits on your table. |
+| **Medium** (2 to 4 weeks) | A VR drum kit. A furniture preview for one local shop. A museum guide for five objects. |
+| **Advanced** (a month or more) | A safety training scene that scores the learner. A hand-tracked puzzle. A shared whiteboard for two people. |
+
+Need starting code? [Ten WebXR Projects](https://github.com/chhavi-gg/ten-webxr-projects) for headsets and browsers, [WebAR Starter](https://github.com/chhavi-gg/webar-starter) for phones.
+
+## Which jobs use this?
+
+| Role | What the work is | Show this |
+|---|---|---|
+| **XR developer** | Builds apps in Unity, Unreal or on the web | Three finished projects, each with a 30-second video |
+| **AR creator** | Makes face and world effects for brands | A set of published effects |
+| **3D artist** | Makes models that look good and run fast | One model, before and after you made it lighter |
+| **XR designer** | Decides where things go and how people use them | A tested idea: what confused people, what you changed |
+| **Learning or training designer** | Turns a task into something people practise | One short training scene with a clear goal |
+
+**Where they work:** games, training, shops, architecture, museums, health and marketing studios.
+
+**Search for:** "XR developer", "Unity developer", "AR creator", "3D web developer", "immersive learning", for example on [LinkedIn Jobs](https://www.linkedin.com/jobs/). Fewer adverts say "XR" than you'd expect, so search for Unity and three.js too.
+
+## What next?
+
+**Free courses:** [Unity VR Development](https://learn.unity.com/pathway/vr-development), [three.js manual](https://threejs.org/manual/), [official WebXR samples](https://immersive-web.github.io/webxr-samples/), [Lens Studio guides](https://docs.lensstudio.com/) for social AR.
+
+**People to learn with:** [Bharat XR](https://bharatxr.co), [three.js forum](https://discourse.threejs.org/), [Immersive Web](https://immersiveweb.dev/). For the industry side, [Augmented World Expo](https://www.awexr.com/).
+
+**Keep up:** [Khronos](https://www.khronos.org/openxr/) for OpenXR, and the release notes for your engine. Read them monthly, not daily.
+
+**Add AI to it:** [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path). **Put a server behind it:** [the cloud path](https://github.com/chhavi-gg/cloud-learning-path).
 
 ## Contributing
 
@@ -191,4 +254,4 @@ Found a dead link or an out-of-date step? Open an issue with the link and what c
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). Links and support notes were checked in December 2026.
+MIT. See [LICENSE](LICENSE). Links and numbers were checked in December 2026.
